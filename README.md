@@ -39,21 +39,13 @@
 
 - [feat(projects): add herdr-zcode-plugin and herdr-codebuddy-plugin project pages](https://github.com/ansidev/blog/pull/21) on [ansidev/blog](https://github.com/ansidev/blog) (1 week ago)
 - [feat: Update skill-manager-cli logo and favicon](https://github.com/ansidev/blog/pull/20) on [ansidev/blog](https://github.com/ansidev/blog) (1 week ago)
-- [docs(posts): add SSH from non-admin Windows to macOS via cloudflared + PuTTY guide (BLOG-6)](https://github.com/ansidev/blog/pull/19) on [ansidev/blog](https://github.com/ansidev/blog) (1 week ago)
+- [docs(posts): add SSH from non-admin Windows to macOS via cloudflared + PuTTY guide (BLOG-6)](https://github.com/ansidev/blog/pull/19) on [ansidev/blog](https://github.com/ansidev/blog) (2 weeks ago)
 - [feat(ASN-1): add approved PR preview deployments](https://github.com/ansidev/awesome-nuxt/pull/415) on [ansidev/awesome-nuxt](https://github.com/ansidev/awesome-nuxt) (2 weeks ago)
 - [Update release workflow and migrate project specs](https://github.com/ansidev/anti-locker/pull/11) on [ansidev/anti-locker](https://github.com/ansidev/anti-locker) (2 weeks ago)
 
 #### 📜 My recent blog posts
 
-<!-- BLOG-POST-LIST:START -->
-- [herdr-codebuddy-plugin](https://ansidev.xyz/projects/herdr-codebuddy-plugin)
-- [SSH from a non-admin Windows machine to a remote Mac with cloudflared and PuTTY](https://ansidev.xyz/posts/2026-11-18-ssh-from-non-admin-windows-to-macos-with-cloudflared-and-putty)
-- [herdr-zcode-plugin](https://ansidev.xyz/projects/herdr-zcode-plugin)
-- [skill-manager-cli](https://ansidev.xyz/projects/skill-manager-cli)
-- [What I Learned Fixing Stale Production CSS](https://ansidev.xyz/posts/2026-11-13-what-i-learned-fixing-stale-production-css)
-- [Aligning Renovate with pnpm&#39;s minimumReleaseAge supply-chain policy](https://ansidev.xyz/posts/2026-11-01-align-renovate-with-pnpm-minimum-release-age)
-- [Bulk-import directories into zoxide with zx-import](https://ansidev.xyz/posts/2026-10-31-bulk-import-directories-into-zoxide-with-zx-import)
-<!-- BLOG-POST-LIST:END -->
+<!-- BLOG-POST-LIST:START --><!-- BLOG-POST-LIST:END -->
 
 #### Coding statistics
 
