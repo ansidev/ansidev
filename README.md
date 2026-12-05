@@ -14,22 +14,22 @@
 #### 👷 Check out what I'm currently working on
 
 - [ansidev/awesome-nuxt](https://github.com/ansidev/awesome-nuxt) - 🎉 A curated list of awesome things related to Nuxt.js (today)
+- [ansidev/pi-ask-user-question](https://github.com/ansidev/pi-ask-user-question) (today)
 - [ansidev/herdr-codebuddy-plugin](https://github.com/ansidev/herdr-codebuddy-plugin) - Herdr plugin that adds CodeBuddy agent support — live pane state (working/blocked/idle) in the sidebar and session restore. (2 weeks ago)
 - [ansidev/blog](https://github.com/ansidev/blog) - Personal blog of ansidev - https://ansidev.xyz (version 3) (2 weeks ago)
 - [ansidev/herdr-zcode-plugin](https://github.com/ansidev/herdr-zcode-plugin) - Herdr plugin that adds ZCode agent support — live pane state (working/blocked/idle) in the sidebar and session restore. (2 weeks ago)
-- [ansidev/skill-manager-cli](https://github.com/ansidev/skill-manager-cli) (2 weeks ago)
 
 #### 🌱 My latest projects
 
+- [ansidev/pi-ask-user-question](https://github.com/ansidev/pi-ask-user-question)
 - [ansidev/herdr-zcode-plugin](https://github.com/ansidev/herdr-zcode-plugin) - Herdr plugin that adds ZCode agent support — live pane state (working/blocked/idle) in the sidebar and session restore.
 - [ansidev/herdr-codebuddy-plugin](https://github.com/ansidev/herdr-codebuddy-plugin) - Herdr plugin that adds CodeBuddy agent support — live pane state (working/blocked/idle) in the sidebar and session restore.
 - [ansidev/kiro](https://github.com/ansidev/kiro)
 - [ansidev/ask-my-docs](https://github.com/ansidev/ask-my-docs)
-- [ansidev/skill-manager-cli](https://github.com/ansidev/skill-manager-cli)
 
 #### 🔭 Latest releases I've contributed to
 
-- [ansidev/awesome-nuxt](https://github.com/ansidev/awesome-nuxt) ([v2.2.0](https://github.com/ansidev/awesome-nuxt/releases/tag/v2.2.0), 1 day ago) - 🎉 A curated list of awesome things related to Nuxt.js
+- [ansidev/awesome-nuxt](https://github.com/ansidev/awesome-nuxt) ([v2.3.0](https://github.com/ansidev/awesome-nuxt/releases/tag/v2.3.0), 1 day ago) - 🎉 A curated list of awesome things related to Nuxt.js
 - [ansidev/skill-manager-cli](https://github.com/ansidev/skill-manager-cli) ([v1.1.0](https://github.com/ansidev/skill-manager-cli/releases/tag/v1.1.0), 2 weeks ago)
 - [ansidev/vitepress-theme-ansidev](https://github.com/ansidev/vitepress-theme-ansidev) ([v1.4.0](https://github.com/ansidev/vitepress-theme-ansidev/releases/tag/v1.4.0), 1 month ago) - A VitePress theme for https://ansidev.xyz/
 - [ansidev/resume-cli-ce](https://github.com/ansidev/resume-cli-ce) ([v0.3.0](https://github.com/ansidev/resume-cli-ce/releases/tag/v0.3.0), 1 month ago) - Resume CLI
@@ -37,23 +37,15 @@
 
 #### 🔨 Latest Pull Requests I published
 
-- [revert(ASN-1): drop approved PR preview deployments](https://github.com/ansidev/awesome-nuxt/pull/435) on [ansidev/awesome-nuxt](https://github.com/ansidev/awesome-nuxt) (today)
-- [feat(ASN-2): revert ASN-1 and add fork PR clone deployment flow](https://github.com/ansidev/awesome-nuxt/pull/434) on [ansidev/awesome-nuxt](https://github.com/ansidev/awesome-nuxt) (today)
-- [fix(build): remove astro-purgecss so prose typography survives the build](https://github.com/ansidev/leetcode-blog/pull/1481) on [ansidev/leetcode-blog](https://github.com/ansidev/leetcode-blog) (today)
-- [Merge branch release/2.2.0 into develop](https://github.com/ansidev/awesome-nuxt/pull/428) on [ansidev/awesome-nuxt](https://github.com/ansidev/awesome-nuxt) (1 day ago)
-- [Release v2.2.0](https://github.com/ansidev/awesome-nuxt/pull/427) on [ansidev/awesome-nuxt](https://github.com/ansidev/awesome-nuxt) (1 day ago)
+- [Clones #433](https://github.com/ansidev/awesome-nuxt/pull/443) on [ansidev/awesome-nuxt](https://github.com/ansidev/awesome-nuxt) (1 day ago)
+- [fix(ASN-2): give the clone cherry-pick an explicit git identity](https://github.com/ansidev/awesome-nuxt/pull/442) on [ansidev/awesome-nuxt](https://github.com/ansidev/awesome-nuxt) (1 day ago)
+- [Merge branch release/2.3.0 into develop](https://github.com/ansidev/awesome-nuxt/pull/441) on [ansidev/awesome-nuxt](https://github.com/ansidev/awesome-nuxt) (1 day ago)
+- [Release v2.3.0](https://github.com/ansidev/awesome-nuxt/pull/440) on [ansidev/awesome-nuxt](https://github.com/ansidev/awesome-nuxt) (1 day ago)
+- [Hotfix v2.2.1](https://github.com/ansidev/awesome-nuxt/pull/438) on [ansidev/awesome-nuxt](https://github.com/ansidev/awesome-nuxt) (1 day ago)
 
 #### 📜 My recent blog posts
 
-<!-- BLOG-POST-LIST:START -->
-- [herdr-codebuddy-plugin](https://ansidev.xyz/projects/herdr-codebuddy-plugin)
-- [SSH from a non-admin Windows machine to a remote Mac with cloudflared and PuTTY](https://ansidev.xyz/posts/2026-11-18-ssh-from-non-admin-windows-to-macos-with-cloudflared-and-putty)
-- [herdr-zcode-plugin](https://ansidev.xyz/projects/herdr-zcode-plugin)
-- [skill-manager-cli](https://ansidev.xyz/projects/skill-manager-cli)
-- [What I Learned Fixing Stale Production CSS](https://ansidev.xyz/posts/2026-11-13-what-i-learned-fixing-stale-production-css)
-- [Aligning Renovate with pnpm&#39;s minimumReleaseAge supply-chain policy](https://ansidev.xyz/posts/2026-11-01-align-renovate-with-pnpm-minimum-release-age)
-- [Bulk-import directories into zoxide with zx-import](https://ansidev.xyz/posts/2026-10-31-bulk-import-directories-into-zoxide-with-zx-import)
-<!-- BLOG-POST-LIST:END -->
+<!-- BLOG-POST-LIST:START --><!-- BLOG-POST-LIST:END -->
 
 #### Coding statistics
 
