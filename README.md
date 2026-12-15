@@ -13,10 +13,10 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [ansidev/pi-ask-user-question](https://github.com/ansidev/pi-ask-user-question) (1 week ago)
+- [ansidev/blog](https://github.com/ansidev/blog) - Personal blog of ansidev - https://ansidev.xyz (version 3) (today)
+- [ansidev/pi-ask-user-question](https://github.com/ansidev/pi-ask-user-question) (today)
 - [ansidev/awesome-nuxt](https://github.com/ansidev/awesome-nuxt) - 🎉 A curated list of awesome things related to Nuxt.js (1 week ago)
 - [ansidev/herdr-codebuddy-plugin](https://github.com/ansidev/herdr-codebuddy-plugin) - Herdr plugin that adds CodeBuddy agent support — live pane state (working/blocked/idle) in the sidebar and session restore. (3 weeks ago)
-- [ansidev/blog](https://github.com/ansidev/blog) - Personal blog of ansidev - https://ansidev.xyz (version 3) (3 weeks ago)
 - [ansidev/herdr-zcode-plugin](https://github.com/ansidev/herdr-zcode-plugin) - Herdr plugin that adds ZCode agent support — live pane state (working/blocked/idle) in the sidebar and session restore. (3 weeks ago)
 
 #### 🌱 My latest projects
@@ -30,30 +30,22 @@
 #### 🔭 Latest releases I've contributed to
 
 - [ansidev/awesome-nuxt](https://github.com/ansidev/awesome-nuxt) ([v2.3.0](https://github.com/ansidev/awesome-nuxt/releases/tag/v2.3.0), 1 week ago) - 🎉 A curated list of awesome things related to Nuxt.js
-- [ansidev/skill-manager-cli](https://github.com/ansidev/skill-manager-cli) ([v1.1.0](https://github.com/ansidev/skill-manager-cli/releases/tag/v1.1.0), 4 weeks ago)
+- [ansidev/skill-manager-cli](https://github.com/ansidev/skill-manager-cli) ([v1.1.0](https://github.com/ansidev/skill-manager-cli/releases/tag/v1.1.0), 1 month ago)
 - [ansidev/vitepress-theme-ansidev](https://github.com/ansidev/vitepress-theme-ansidev) ([v1.4.0](https://github.com/ansidev/vitepress-theme-ansidev/releases/tag/v1.4.0), 1 month ago) - A VitePress theme for https://ansidev.xyz/
 - [ansidev/resume-cli-ce](https://github.com/ansidev/resume-cli-ce) ([v0.3.0](https://github.com/ansidev/resume-cli-ce/releases/tag/v0.3.0), 1 month ago) - Resume CLI
 - [heyhuynhgiabuu/proxypal](https://github.com/heyhuynhgiabuu/proxypal) ([v0.4.53](https://github.com/heyhuynhgiabuu/proxypal/releases/tag/v0.4.53), 3 months ago) - A desktop app that lets you use your AI subscriptions (Claude, ChatGPT, Gemini, GitHub Copilot) with any coding tool. Wraps CLIProxyAPI with a clean UI for managing connections and tracking usage.
 
 #### 🔨 Latest Pull Requests I published
 
+- [fix(seo): give listing pages distinct titles, metadata and headings](https://github.com/ansidev/blog/pull/22) on [ansidev/blog](https://github.com/ansidev/blog) (today)
 - [feat: report blocked program status while a question waits](https://github.com/ansidev/pi-ask-user-question/pull/1) on [ansidev/pi-ask-user-question](https://github.com/ansidev/pi-ask-user-question) (1 week ago)
 - [Clones #426](https://github.com/ansidev/awesome-nuxt/pull/445) on [ansidev/awesome-nuxt](https://github.com/ansidev/awesome-nuxt) (1 week ago)
 - [Clones #433](https://github.com/ansidev/awesome-nuxt/pull/443) on [ansidev/awesome-nuxt](https://github.com/ansidev/awesome-nuxt) (1 week ago)
 - [fix(ASN-2): give the clone cherry-pick an explicit git identity](https://github.com/ansidev/awesome-nuxt/pull/442) on [ansidev/awesome-nuxt](https://github.com/ansidev/awesome-nuxt) (1 week ago)
-- [Merge branch release/2.3.0 into develop](https://github.com/ansidev/awesome-nuxt/pull/441) on [ansidev/awesome-nuxt](https://github.com/ansidev/awesome-nuxt) (1 week ago)
 
 #### 📜 My recent blog posts
 
-<!-- BLOG-POST-LIST:START -->
-- [herdr-codebuddy-plugin](https://ansidev.xyz/projects/herdr-codebuddy-plugin)
-- [SSH from a non-admin Windows machine to a remote Mac with cloudflared and PuTTY](https://ansidev.xyz/posts/2026-11-18-ssh-from-non-admin-windows-to-macos-with-cloudflared-and-putty)
-- [herdr-zcode-plugin](https://ansidev.xyz/projects/herdr-zcode-plugin)
-- [skill-manager-cli](https://ansidev.xyz/projects/skill-manager-cli)
-- [What I Learned Fixing Stale Production CSS](https://ansidev.xyz/posts/2026-11-13-what-i-learned-fixing-stale-production-css)
-- [Aligning Renovate with pnpm&#39;s minimumReleaseAge supply-chain policy](https://ansidev.xyz/posts/2026-11-01-align-renovate-with-pnpm-minimum-release-age)
-- [Bulk-import directories into zoxide with zx-import](https://ansidev.xyz/posts/2026-10-31-bulk-import-directories-into-zoxide-with-zx-import)
-<!-- BLOG-POST-LIST:END -->
+<!-- BLOG-POST-LIST:START --><!-- BLOG-POST-LIST:END -->
 
 #### Coding statistics
 
