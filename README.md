@@ -13,11 +13,11 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [ansidev/kiro](https://github.com/ansidev/kiro) (today)
+- [ansidev/kiro](https://github.com/ansidev/kiro) (1 day ago)
 - [ansidev/blog](https://github.com/ansidev/blog) - Personal blog of ansidev - https://ansidev.xyz (version 3) (1 day ago)
-- [ansidev/pi-ask-user-question](https://github.com/ansidev/pi-ask-user-question) (2 days ago)
+- [ansidev/pi-ask-user-question](https://github.com/ansidev/pi-ask-user-question) (3 days ago)
 - [ansidev/awesome-nuxt](https://github.com/ansidev/awesome-nuxt) - 🎉 A curated list of awesome things related to Nuxt.js (2 weeks ago)
-- [ansidev/herdr-codebuddy-plugin](https://github.com/ansidev/herdr-codebuddy-plugin) - Herdr plugin that adds CodeBuddy agent support — live pane state (working/blocked/idle) in the sidebar and session restore. (4 weeks ago)
+- [ansidev/herdr-codebuddy-plugin](https://github.com/ansidev/herdr-codebuddy-plugin) - Herdr plugin that adds CodeBuddy agent support — live pane state (working/blocked/idle) in the sidebar and session restore. (1 month ago)
 
 #### 🌱 My latest projects
 
@@ -37,23 +37,15 @@
 
 #### 🔨 Latest Pull Requests I published
 
-- [fix(seo): remove duplicate metadata and noindex thin category/archive pages (BLOG-11)](https://github.com/ansidev/blog/pull/26) on [ansidev/blog](https://github.com/ansidev/blog) (1 day ago)
-- [feat(BLOG-10): enhance solve/resolve post with answer, table and examples](https://github.com/ansidev/blog/pull/25) on [ansidev/blog](https://github.com/ansidev/blog) (2 days ago)
-- [feat(BLOG-9): publish English version of macOS damaged app post](https://github.com/ansidev/blog/pull/24) on [ansidev/blog](https://github.com/ansidev/blog) (2 days ago)
-- [fix(seo): 301 legacy blog-v1 URLs to blog-v3 (BLOG-8)](https://github.com/ansidev/blog/pull/23) on [ansidev/blog](https://github.com/ansidev/blog) (2 days ago)
-- [fix(seo): give listing pages distinct titles, metadata and headings](https://github.com/ansidev/blog/pull/22) on [ansidev/blog](https://github.com/ansidev/blog) (4 days ago)
+- [feat(post-title-length): enforce 60-char post titles with a verifier gate](https://github.com/ansidev/blog/pull/27) on [ansidev/blog](https://github.com/ansidev/blog) (1 day ago)
+- [fix(seo): remove duplicate metadata and noindex thin category/archive pages (BLOG-11)](https://github.com/ansidev/blog/pull/26) on [ansidev/blog](https://github.com/ansidev/blog) (2 days ago)
+- [feat(BLOG-10): enhance solve/resolve post with answer, table and examples](https://github.com/ansidev/blog/pull/25) on [ansidev/blog](https://github.com/ansidev/blog) (3 days ago)
+- [feat(BLOG-9): publish English version of macOS damaged app post](https://github.com/ansidev/blog/pull/24) on [ansidev/blog](https://github.com/ansidev/blog) (3 days ago)
+- [fix(seo): 301 legacy blog-v1 URLs to blog-v3 (BLOG-8)](https://github.com/ansidev/blog/pull/23) on [ansidev/blog](https://github.com/ansidev/blog) (3 days ago)
 
 #### 📜 My recent blog posts
 
-<!-- BLOG-POST-LIST:START -->
-- [herdr-codebuddy-plugin](https://ansidev.xyz/projects/herdr-codebuddy-plugin)
-- [SSH from a non-admin Windows machine to a remote Mac with cloudflared and PuTTY](https://ansidev.xyz/posts/2026-11-18-ssh-from-non-admin-windows-to-macos-with-cloudflared-and-putty)
-- [herdr-zcode-plugin](https://ansidev.xyz/projects/herdr-zcode-plugin)
-- [skill-manager-cli](https://ansidev.xyz/projects/skill-manager-cli)
-- [What I Learned Fixing Stale Production CSS](https://ansidev.xyz/posts/2026-11-13-what-i-learned-fixing-stale-production-css)
-- [Aligning Renovate with pnpm&#39;s minimumReleaseAge supply-chain policy](https://ansidev.xyz/posts/2026-11-01-align-renovate-with-pnpm-minimum-release-age)
-- [Bulk-import directories into zoxide with zx-import](https://ansidev.xyz/posts/2026-10-31-bulk-import-directories-into-zoxide-with-zx-import)
-<!-- BLOG-POST-LIST:END -->
+<!-- BLOG-POST-LIST:START --><!-- BLOG-POST-LIST:END -->
 
 #### Coding statistics
 
