@@ -13,9 +13,9 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [ansidev/blog](https://github.com/ansidev/blog) - Personal blog of ansidev - https://ansidev.xyz (version 3) (3 days ago)
-- [ansidev/kiro](https://github.com/ansidev/kiro) (4 days ago)
-- [ansidev/pi-ask-user-question](https://github.com/ansidev/pi-ask-user-question) (6 days ago)
+- [ansidev/blog](https://github.com/ansidev/blog) - Personal blog of ansidev - https://ansidev.xyz (version 3) (4 days ago)
+- [ansidev/kiro](https://github.com/ansidev/kiro) (5 days ago)
+- [ansidev/pi-ask-user-question](https://github.com/ansidev/pi-ask-user-question) (1 week ago)
 - [ansidev/awesome-nuxt](https://github.com/ansidev/awesome-nuxt) - 🎉 A curated list of awesome things related to Nuxt.js (2 weeks ago)
 - [ansidev/herdr-codebuddy-plugin](https://github.com/ansidev/herdr-codebuddy-plugin) - Herdr plugin that adds CodeBuddy agent support — live pane state (working/blocked/idle) in the sidebar and session restore. (1 month ago)
 
@@ -37,23 +37,15 @@
 
 #### 🔨 Latest Pull Requests I published
 
-- [feat(solutions): add LeetCode #1 Two Sum solution](https://github.com/ansidev/leetcode-blog/pull/1512) on [ansidev/leetcode-blog](https://github.com/ansidev/leetcode-blog) (1 day ago)
-- [docs(posts): add MCP connection troubleshooting guide](https://github.com/ansidev/blog/pull/28) on [ansidev/blog](https://github.com/ansidev/blog) (3 days ago)
-- [feat(post-title-length): enforce 60-char post titles with a verifier gate](https://github.com/ansidev/blog/pull/27) on [ansidev/blog](https://github.com/ansidev/blog) (4 days ago)
-- [fix(seo): remove duplicate metadata and noindex thin category/archive pages (BLOG-11)](https://github.com/ansidev/blog/pull/26) on [ansidev/blog](https://github.com/ansidev/blog) (5 days ago)
-- [feat(BLOG-10): enhance solve/resolve post with answer, table and examples](https://github.com/ansidev/blog/pull/25) on [ansidev/blog](https://github.com/ansidev/blog) (6 days ago)
+- [feat(solutions): add LeetCode #1 Two Sum solution](https://github.com/ansidev/leetcode-blog/pull/1512) on [ansidev/leetcode-blog](https://github.com/ansidev/leetcode-blog) (2 days ago)
+- [docs(posts): add MCP connection troubleshooting guide](https://github.com/ansidev/blog/pull/28) on [ansidev/blog](https://github.com/ansidev/blog) (4 days ago)
+- [feat(post-title-length): enforce 60-char post titles with a verifier gate](https://github.com/ansidev/blog/pull/27) on [ansidev/blog](https://github.com/ansidev/blog) (5 days ago)
+- [fix(seo): remove duplicate metadata and noindex thin category/archive pages (BLOG-11)](https://github.com/ansidev/blog/pull/26) on [ansidev/blog](https://github.com/ansidev/blog) (6 days ago)
+- [feat(BLOG-10): enhance solve/resolve post with answer, table and examples](https://github.com/ansidev/blog/pull/25) on [ansidev/blog](https://github.com/ansidev/blog) (1 week ago)
 
 #### 📜 My recent blog posts
 
-<!-- BLOG-POST-LIST:START -->
-- [Troubleshooting MCP Connection Failures](https://ansidev.xyz/posts/2026-12-20-how-to-troubleshoot-mcp-connection-failures-in-ai-agents)
-- [herdr-codebuddy-plugin](https://ansidev.xyz/projects/herdr-codebuddy-plugin)
-- [SSH Windows to Mac via cloudflared + PuTTY](https://ansidev.xyz/posts/2026-11-18-ssh-from-non-admin-windows-to-macos-with-cloudflared-and-putty)
-- [herdr-zcode-plugin](https://ansidev.xyz/projects/herdr-zcode-plugin)
-- [skill-manager-cli](https://ansidev.xyz/projects/skill-manager-cli)
-- [What I Learned Fixing Stale Production CSS](https://ansidev.xyz/posts/2026-11-13-what-i-learned-fixing-stale-production-css)
-- [Renovate + pnpm minimumReleaseAge policy](https://ansidev.xyz/posts/2026-11-01-align-renovate-with-pnpm-minimum-release-age)
-<!-- BLOG-POST-LIST:END -->
+<!-- BLOG-POST-LIST:START --><!-- BLOG-POST-LIST:END -->
 
 #### Coding statistics
 
