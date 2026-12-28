@@ -13,11 +13,11 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [ansidev/skills](https://github.com/ansidev/skills) - Agent skills used by ansidev (1 day ago)
-- [ansidev/ecvn-daily-devotional](https://github.com/ansidev/ecvn-daily-devotional) - ECVN Daily Devotionals (1 day ago)
-- [ansidev/gh-env-sync](https://github.com/ansidev/gh-env-sync) - GitHub Actions Secrets & Variables Synchronization Tool (2 days ago)
-- [ansidev/dotbs](https://github.com/ansidev/dotbs) - ansidev's bootstrap script (2 days ago)
-- [ghacts/manual-deploy-to-netlify](https://github.com/ghacts/manual-deploy-to-netlify) - GitHub Actions for manual deploying static site projects to Netlify (2 days ago)
+- [ansidev/skills](https://github.com/ansidev/skills) - Agent skills used by ansidev (2 days ago)
+- [ansidev/ecvn-daily-devotional](https://github.com/ansidev/ecvn-daily-devotional) - ECVN Daily Devotionals (2 days ago)
+- [ansidev/gh-env-sync](https://github.com/ansidev/gh-env-sync) - GitHub Actions Secrets & Variables Synchronization Tool (3 days ago)
+- [ansidev/dotbs](https://github.com/ansidev/dotbs) - ansidev's bootstrap script (3 days ago)
+- [ghacts/manual-deploy-to-netlify](https://github.com/ghacts/manual-deploy-to-netlify) - GitHub Actions for manual deploying static site projects to Netlify (3 days ago)
 
 #### 🌱 My latest projects
 
@@ -29,31 +29,23 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [ghacts/manual-deploy-to-netlify](https://github.com/ghacts/manual-deploy-to-netlify) ([v2.0.1](https://github.com/ghacts/manual-deploy-to-netlify/releases/tag/v2.0.1), 2 days ago) - GitHub Actions for manual deploying static site projects to Netlify
-- [ansidev/awesome-nuxt](https://github.com/ansidev/awesome-nuxt) ([v2.3.0](https://github.com/ansidev/awesome-nuxt/releases/tag/v2.3.0), 3 weeks ago) - 🎉 A curated list of awesome things related to Nuxt.js
+- [ghacts/manual-deploy-to-netlify](https://github.com/ghacts/manual-deploy-to-netlify) ([v2.0.1](https://github.com/ghacts/manual-deploy-to-netlify/releases/tag/v2.0.1), 3 days ago) - GitHub Actions for manual deploying static site projects to Netlify
+- [ansidev/awesome-nuxt-staged-test](https://github.com/ansidev/awesome-nuxt-staged-test) ([v2.3.0](https://github.com/ansidev/awesome-nuxt-staged-test/releases/tag/v2.3.0), 3 weeks ago) - 🎉 A curated list of awesome things related to Nuxt.js
 - [ansidev/skill-manager-cli](https://github.com/ansidev/skill-manager-cli) ([v1.1.0](https://github.com/ansidev/skill-manager-cli/releases/tag/v1.1.0), 1 month ago)
 - [ansidev/vitepress-theme-ansidev](https://github.com/ansidev/vitepress-theme-ansidev) ([v1.4.0](https://github.com/ansidev/vitepress-theme-ansidev/releases/tag/v1.4.0), 1 month ago) - A VitePress theme for https://ansidev.xyz/
-- [ansidev/resume-cli-ce](https://github.com/ansidev/resume-cli-ce) ([v0.3.0](https://github.com/ansidev/resume-cli-ce/releases/tag/v0.3.0), 1 month ago) - Resume CLI
+- [ansidev/resume-cli-ce](https://github.com/ansidev/resume-cli-ce) ([v0.3.0](https://github.com/ansidev/resume-cli-ce/releases/tag/v0.3.0), 2 months ago) - Resume CLI
 
 #### 🔨 Latest Pull Requests I published
 
-- [ci(ECVNDD-3): consolidate stages and update actions](https://github.com/ansidev/ecvn-daily-devotional/pull/2) on [ansidev/ecvn-daily-devotional](https://github.com/ansidev/ecvn-daily-devotional) (1 day ago)
-- [ci(ECVNDD-3): consolidate workflow setup and deployment](https://github.com/ansidev/ecvn-daily-devotional/pull/1) on [ansidev/ecvn-daily-devotional](https://github.com/ansidev/ecvn-daily-devotional) (1 day ago)
-- [Release v2.0.1](https://github.com/ghacts/manual-deploy-to-netlify/pull/4) on [ghacts/manual-deploy-to-netlify](https://github.com/ghacts/manual-deploy-to-netlify) (2 days ago)
-- [feat(solutions): add LeetCode #1 Two Sum solution](https://github.com/ansidev/leetcode-blog/pull/1512) on [ansidev/leetcode-blog](https://github.com/ansidev/leetcode-blog) (5 days ago)
-- [docs(posts): add MCP connection troubleshooting guide](https://github.com/ansidev/blog/pull/28) on [ansidev/blog](https://github.com/ansidev/blog) (1 week ago)
+- [test: review signal workflow path](https://github.com/legoiv/awesome-nuxt/pull/15) on [legoiv/awesome-nuxt](https://github.com/legoiv/awesome-nuxt) (1 day ago)
+- [test: conflict replay gate](https://github.com/legoiv/awesome-nuxt/pull/14) on [legoiv/awesome-nuxt](https://github.com/legoiv/awesome-nuxt) (1 day ago)
+- [Temporary ASN-3 staged workflow test](https://github.com/legoiv/awesome-nuxt/pull/1) on [legoiv/awesome-nuxt](https://github.com/legoiv/awesome-nuxt) (1 day ago)
+- [ci(ECVNDD-3): consolidate stages and update actions](https://github.com/ansidev/ecvn-daily-devotional/pull/2) on [ansidev/ecvn-daily-devotional](https://github.com/ansidev/ecvn-daily-devotional) (2 days ago)
+- [ci(ECVNDD-3): consolidate workflow setup and deployment](https://github.com/ansidev/ecvn-daily-devotional/pull/1) on [ansidev/ecvn-daily-devotional](https://github.com/ansidev/ecvn-daily-devotional) (2 days ago)
 
 #### 📜 My recent blog posts
 
-<!-- BLOG-POST-LIST:START -->
-- [Troubleshooting MCP Connection Failures](https://ansidev.xyz/posts/2026-12-20-how-to-troubleshoot-mcp-connection-failures-in-ai-agents)
-- [herdr-codebuddy-plugin](https://ansidev.xyz/projects/herdr-codebuddy-plugin)
-- [SSH Windows to Mac via cloudflared + PuTTY](https://ansidev.xyz/posts/2026-11-18-ssh-from-non-admin-windows-to-macos-with-cloudflared-and-putty)
-- [herdr-zcode-plugin](https://ansidev.xyz/projects/herdr-zcode-plugin)
-- [skill-manager-cli](https://ansidev.xyz/projects/skill-manager-cli)
-- [What I Learned Fixing Stale Production CSS](https://ansidev.xyz/posts/2026-11-13-what-i-learned-fixing-stale-production-css)
-- [Renovate + pnpm minimumReleaseAge policy](https://ansidev.xyz/posts/2026-11-01-align-renovate-with-pnpm-minimum-release-age)
-<!-- BLOG-POST-LIST:END -->
+<!-- BLOG-POST-LIST:START --><!-- BLOG-POST-LIST:END -->
 
 #### Coding statistics
 
