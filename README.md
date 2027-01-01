@@ -13,47 +13,39 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [ansidev/blog](https://github.com/ansidev/blog) - Personal blog of ansidev - https://ansidev.xyz (version 3) (today)
-- [ansidev/awesome-nuxt](https://github.com/ansidev/awesome-nuxt) - 🎉 A curated list of awesome things related to Nuxt.js (1 day ago)
-- [ansidev/ecvn-daily-devotional](https://github.com/ansidev/ecvn-daily-devotional) - ECVN Daily Devotionals (2 days ago)
-- [ansidev/skills](https://github.com/ansidev/skills) - Agent skills used by ansidev (5 days ago)
-- [ansidev/dotbs](https://github.com/ansidev/dotbs) - ansidev's bootstrap script (6 days ago)
+- [ansidev/skills](https://github.com/ansidev/skills) - Agent skills used by ansidev (today)
+- [ansidev/blog](https://github.com/ansidev/blog) - Personal blog of ansidev - https://ansidev.xyz (version 3) (1 day ago)
+- [ansidev/kiro](https://github.com/ansidev/kiro) (1 day ago)
+- [ansidev/workspace-manager](https://github.com/ansidev/workspace-manager) - A Go CLI for managing terminal workspaces with herdr and Tern, plus Git worktrees with Worktrunk. (1 day ago)
+- [ansidev/awesome-nuxt](https://github.com/ansidev/awesome-nuxt) - 🎉 A curated list of awesome things related to Nuxt.js (2 days ago)
 
 #### 🌱 My latest projects
 
+- [ansidev/workspace-manager](https://github.com/ansidev/workspace-manager) - A Go CLI for managing terminal workspaces with herdr and Tern, plus Git worktrees with Worktrunk.
 - [ansidev/ecvn-daily-devotional](https://github.com/ansidev/ecvn-daily-devotional) - ECVN Daily Devotionals
 - [ansidev/pi-ask-user-question](https://github.com/ansidev/pi-ask-user-question)
 - [ansidev/herdr-zcode-plugin](https://github.com/ansidev/herdr-zcode-plugin) - Herdr plugin that adds ZCode agent support — live pane state (working/blocked/idle) in the sidebar and session restore.
 - [ansidev/herdr-codebuddy-plugin](https://github.com/ansidev/herdr-codebuddy-plugin) - Herdr plugin that adds CodeBuddy agent support — live pane state (working/blocked/idle) in the sidebar and session restore.
-- [ansidev/kiro](https://github.com/ansidev/kiro)
 
 #### 🔭 Latest releases I've contributed to
 
-- [ansidev/awesome-nuxt](https://github.com/ansidev/awesome-nuxt) ([v2.4.6](https://github.com/ansidev/awesome-nuxt/releases/tag/v2.4.6), 1 day ago) - 🎉 A curated list of awesome things related to Nuxt.js
-- [ghacts/manual-deploy-to-netlify](https://github.com/ghacts/manual-deploy-to-netlify) ([v2.0.1](https://github.com/ghacts/manual-deploy-to-netlify/releases/tag/v2.0.1), 6 days ago) - GitHub Actions for manual deploying static site projects to Netlify
+- [ansidev/awesome-nuxt](https://github.com/ansidev/awesome-nuxt) ([v2.4.6](https://github.com/ansidev/awesome-nuxt/releases/tag/v2.4.6), 2 days ago) - 🎉 A curated list of awesome things related to Nuxt.js
+- [ghacts/manual-deploy-to-netlify](https://github.com/ghacts/manual-deploy-to-netlify) ([v2.0.1](https://github.com/ghacts/manual-deploy-to-netlify/releases/tag/v2.0.1), 1 week ago) - GitHub Actions for manual deploying static site projects to Netlify
 - [ansidev/skill-manager-cli](https://github.com/ansidev/skill-manager-cli) ([v1.1.0](https://github.com/ansidev/skill-manager-cli/releases/tag/v1.1.0), 1 month ago)
 - [ansidev/vitepress-theme-ansidev](https://github.com/ansidev/vitepress-theme-ansidev) ([v1.4.0](https://github.com/ansidev/vitepress-theme-ansidev/releases/tag/v1.4.0), 2 months ago) - A VitePress theme for https://ansidev.xyz/
 - [ansidev/resume-cli-ce](https://github.com/ansidev/resume-cli-ce) ([v0.3.0](https://github.com/ansidev/resume-cli-ce/releases/tag/v0.3.0), 2 months ago) - Resume CLI
 
 #### 🔨 Latest Pull Requests I published
 
-- [feat(mermaid-diagram): replace Mermaid with Pele and add pan/fit controls](https://github.com/ansidev/blog/pull/30) on [ansidev/blog](https://github.com/ansidev/blog) (1 day ago)
-- [Merge branch release/2.4.6 into develop](https://github.com/ansidev/awesome-nuxt/pull/481) on [ansidev/awesome-nuxt](https://github.com/ansidev/awesome-nuxt) (1 day ago)
-- [Release v2.4.6](https://github.com/ansidev/awesome-nuxt/pull/480) on [ansidev/awesome-nuxt](https://github.com/ansidev/awesome-nuxt) (1 day ago)
-- [feat(mermaid-post-diagrams): add Mermaid diagrams to blog posts](https://github.com/ansidev/blog/pull/29) on [ansidev/blog](https://github.com/ansidev/blog) (1 day ago)
-- [Clones #429](https://github.com/ansidev/awesome-nuxt/pull/479) on [ansidev/awesome-nuxt](https://github.com/ansidev/awesome-nuxt) (1 day ago)
+- [docs(mermaid-post-diagrams): reconcile approved specification](https://github.com/ansidev/blog/pull/31) on [ansidev/blog](https://github.com/ansidev/blog) (1 day ago)
+- [feat(mermaid-diagram): replace Mermaid with Pele and add pan/fit controls](https://github.com/ansidev/blog/pull/30) on [ansidev/blog](https://github.com/ansidev/blog) (2 days ago)
+- [Merge branch release/2.4.6 into develop](https://github.com/ansidev/awesome-nuxt/pull/481) on [ansidev/awesome-nuxt](https://github.com/ansidev/awesome-nuxt) (2 days ago)
+- [Release v2.4.6](https://github.com/ansidev/awesome-nuxt/pull/480) on [ansidev/awesome-nuxt](https://github.com/ansidev/awesome-nuxt) (2 days ago)
+- [feat(mermaid-post-diagrams): add Mermaid diagrams to blog posts](https://github.com/ansidev/blog/pull/29) on [ansidev/blog](https://github.com/ansidev/blog) (2 days ago)
 
 #### 📜 My recent blog posts
 
-<!-- BLOG-POST-LIST:START -->
-- [GitHub Actions Secrets for Fork PRs](https://ansidev.xyz/posts/2026-12-30-deploying-fork-pull-requests-without-netlify-secrets)
-- [Using Mermaid Diagrams in Blog Posts](https://ansidev.xyz/posts/2026-12-30-using-mermaid-diagrams-in-blog-posts)
-- [Troubleshooting MCP Connection Failures](https://ansidev.xyz/posts/2026-12-20-how-to-troubleshoot-mcp-connection-failures-in-ai-agents)
-- [herdr-codebuddy-plugin](https://ansidev.xyz/projects/herdr-codebuddy-plugin)
-- [SSH Windows to Mac via cloudflared + PuTTY](https://ansidev.xyz/posts/2026-11-18-ssh-from-non-admin-windows-to-macos-with-cloudflared-and-putty)
-- [herdr-zcode-plugin](https://ansidev.xyz/projects/herdr-zcode-plugin)
-- [skill-manager-cli](https://ansidev.xyz/projects/skill-manager-cli)
-<!-- BLOG-POST-LIST:END -->
+<!-- BLOG-POST-LIST:START --><!-- BLOG-POST-LIST:END -->
 
 #### Coding statistics
 
