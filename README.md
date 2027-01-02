@@ -45,7 +45,15 @@
 
 #### 📜 My recent blog posts
 
-<!-- BLOG-POST-LIST:START --><!-- BLOG-POST-LIST:END -->
+<!-- BLOG-POST-LIST:START -->
+- [GitHub Actions Secrets for Fork PRs](https://ansidev.xyz/posts/2026-12-30-deploying-fork-pull-requests-without-netlify-secrets)
+- [Using Mermaid Diagrams in Blog Posts](https://ansidev.xyz/posts/2026-12-30-using-mermaid-diagrams-in-blog-posts)
+- [Troubleshooting MCP Connection Failures](https://ansidev.xyz/posts/2026-12-20-how-to-troubleshoot-mcp-connection-failures-in-ai-agents)
+- [herdr-codebuddy-plugin](https://ansidev.xyz/projects/herdr-codebuddy-plugin)
+- [SSH Windows to Mac via cloudflared + PuTTY](https://ansidev.xyz/posts/2026-11-18-ssh-from-non-admin-windows-to-macos-with-cloudflared-and-putty)
+- [herdr-zcode-plugin](https://ansidev.xyz/projects/herdr-zcode-plugin)
+- [skill-manager-cli](https://ansidev.xyz/projects/skill-manager-cli)
+<!-- BLOG-POST-LIST:END -->
 
 #### Coding statistics
 
